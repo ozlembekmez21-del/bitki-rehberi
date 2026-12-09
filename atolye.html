@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sukulent ve ev bitkisi bakım atölyelerine katılım formu.">
+  <title>Atölye Katılım Formu | Yeşil Köşe Bitki Rehberi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Yeşil Köşe</h1>
+    <p>Evde Bitki Yetiştirme ve Sukulent Bakım Rehberi</p>
+    <nav aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="rehber.html">Bakım Rehberi</a></li>
+        <li><a href="atolye.html" class="aktif" aria-current="page">Atölye</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Yaklaşan Atölyeler</h2>
+      <p>Uygulamalı atölyelerde bitkinizi kendi ellerinizle saksıya alır, bakım rutininizi birlikte oluştururuz.
+      Kontenjanlar sınırlıdır.</p>
+      <div class="tablo-kap">
+        <table>
+          <caption>Atölye takvimi (tüm atölyeler Cumartesi günleri yapılır)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Atölye</th>
+              <th scope="col">Tarih</th>
+              <th scope="col">Saat</th>
+              <th scope="col">Süre</th>
+              <th scope="col">Kontenjan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Sukulent Saksı Tasarımı</th><td>16 Ocak 2027</td><td>11:00</td><td>2 saat</td><td>12 kişi</td></tr>
+            <tr><th scope="row">Teraryum Yapımı</th><td>30 Ocak 2027</td><td>14:00</td><td>2,5 saat</td><td>10 kişi</td></tr>
+            <tr><th scope="row">Bitki Çoğaltma Teknikleri</th><td>13 Şubat 2027</td><td>11:00</td><td>2 saat</td><td>15 kişi</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="duzen-yan">
+      <section>
+        <h2>Atölye Katılım Formu</h2>
+        <p>Yıldızlı (*) alanlar zorunludur.</p>
+        <form action="#" method="post">
+          <div class="alan">
+            <label for="a-ad">Ad Soyad *</label>
+            <input type="text" id="a-ad" name="ad" placeholder="Örn. Mehmet Kaya" required minlength="3">
+          </div>
+
+          <div class="alan">
+            <label for="a-eposta">E-posta *</label>
+            <input type="email" id="a-eposta" name="eposta" placeholder="ornek@mail.com" required>
+          </div>
+
+          <div class="alan">
+            <label for="a-tel">Telefon *</label>
+            <input type="tel" id="a-tel" name="telefon" placeholder="05XX XXX XX XX" pattern="[0-9 ]{10,14}" required>
+          </div>
+
+          <div class="alan">
+            <label for="a-atolye">Katılmak İstediğiniz Atölye *</label>
+            <select id="a-atolye" name="atolye" required>
+              <option value="">Seçiniz</option>
+              <option value="saksi">Sukulent Saksı Tasarımı - 16 Ocak</option>
+              <option value="teraryum">Teraryum Yapımı - 30 Ocak</option>
+              <option value="cogaltma">Bitki Çoğaltma Teknikleri - 13 Şubat</option>
+            </select>
+          </div>
+
+          <div class="alan">
+            <label for="a-kisi">Katılımcı Sayısı *</label>
+            <input type="number" id="a-kisi" name="kisi" min="1" max="4" value="1" required>
+          </div>
+
+          <div class="alan">
+            <label for="a-tarih">Size Uygun Alternatif Tarih</label>
+            <input type="date" id="a-tarih" name="alternatif_tarih">
+          </div>
+
+          <fieldset>
+            <legend>Bitki bakım deneyiminiz *</legend>
+            <label><input type="radio" name="deneyim" value="yeni" required> Yeni başlıyorum</label>
+            <label><input type="radio" name="deneyim" value="orta"> Biraz deneyimim var</label>
+            <label><input type="radio" name="deneyim" value="ileri"> Deneyimliyim</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>İlgilendiğiniz konular</legend>
+            <label><input type="checkbox" name="konu" value="sukulent"> Sukulent</label>
+            <label><input type="checkbox" name="konu" value="kaktus"> Kaktüs</label>
+            <label><input type="checkbox" name="konu" value="suslu"> Süs bitkileri</label>
+            <label><input type="checkbox" name="konu" value="sulama"> Sulama düzeni</label>
+          </fieldset>
+
+          <div class="alan">
+            <label for="a-not">Eklemek İstedikleriniz</label>
+            <textarea id="a-not" name="not" rows="4" placeholder="Beklentilerinizi veya sorularınızı yazın..."></textarea>
+          </div>
+
+          <div class="alan">
+            <label><input type="checkbox" name="onay" required> Katılım koşullarını okudum, kabul ediyorum. *</label>
+          </div>
+
+          <button type="submit">Kaydı Tamamla</button>
+        </form>
+      </section>
+
+      <aside>
+        <h3>Atölyeye Gelirken</h3>
+        <ol>
+          <li>Rahat ve kirlenebilecek kıyafet giyin.</li>
+          <li>Malzemeler (saksı, toprak, bitki) atölye ücretine dahildir.</li>
+          <li>Kendi bitkinizi getirirseniz birlikte inceleyebiliriz.</li>
+          <li>Katılamayacaksanız en az 2 gün önce haber verin.</li>
+        </ol>
+        <img src="images/saksi.svg" alt="Atölyede kullanılan saksı ve bitki çizimi" style="width:100%;border-radius:8px;">
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Yeşil Köşe Bitki Rehberi | Web Tasarımı Dersi Projesi</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evde bitki yetiştirme ve sukulent bakımı için nem, sıcaklık ve sulama rehberi.">
+  <title>İletişim | Yeşil Köşe Bitki Rehberi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Yeşil Köşe</h1>
+    <p>Evde Bitki Yetiştirme ve Sukulent Bakım Rehberi</p>
+    <nav aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="rehber.html">Bakım Rehberi</a></li>
+        <li><a href="atolye.html">Atölye</a></li>
+        <li><a href="iletisim.html" class="aktif" aria-current="page">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="duzen-yan">
+      <section>
+        <h2>Bitki Danışma Formu</h2>
+        <p>Bitkinizle ilgili sorunuzu aşağıdaki formla iletin. Yıldızlı (*) alanlar zorunludur.</p>
+        <form action="#" method="post">
+          <div class="alan">
+            <label for="ad">Ad Soyad *</label>
+            <input type="text" id="ad" name="ad" placeholder="Örn. Ayşe Yılmaz" required minlength="3">
+          </div>
+
+          <div class="alan">
+            <label for="eposta">E-posta *</label>
+            <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+          </div>
+
+          <div class="alan">
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX" pattern="[0-9 ]{10,14}">
+          </div>
+
+          <div class="alan">
+            <label for="tarih">Bitkiyi Aldığınız Tarih</label>
+            <input type="date" id="tarih" name="tarih">
+          </div>
+
+          <div class="alan">
+            <label for="bitki">Bitki Türü *</label>
+            <select id="bitki" name="bitki" required>
+              <option value="">Seçiniz</option>
+              <option value="sukulent">Sukulent</option>
+              <option value="kaktus">Kaktüs</option>
+              <option value="suslu">Süs bitkisi</option>
+              <option value="diger">Diğer</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Bitki nerede duruyor? *</legend>
+            <label><input type="radio" name="konum" value="pencere" required> Pencere önü</label>
+            <label><input type="radio" name="konum" value="oda"> Oda içi</label>
+            <label><input type="radio" name="konum" value="balkon"> Balkon</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Gözlemlediğiniz sorunlar</legend>
+            <label><input type="checkbox" name="sorun" value="sararma"> Sararma</label>
+            <label><input type="checkbox" name="sorun" value="burusma"> Buruşma</label>
+            <label><input type="checkbox" name="sorun" value="curume"> Çürüme</label>
+            <label><input type="checkbox" name="sorun" value="uzama"> Aşırı uzama</label>
+          </fieldset>
+
+          <div class="alan">
+            <label for="soru">Sorunuz *</label>
+            <textarea id="soru" name="soru" rows="5" placeholder="Sorunuzu ayrıntılı yazın..." required minlength="10"></textarea>
+          </div>
+
+          <div class="alan">
+            <label><input type="checkbox" name="onay" required> Bilgilerimin yanıt amacıyla kullanılmasını kabul ediyorum. *</label>
+          </div>
+
+          <button type="submit">Soruyu Gönder</button>
+        </form>
+      </section>
+
+      <aside>
+        <h3>İletişim Bilgileri</h3>
+        <ul>
+          <li>E-posta: bilgi@yesilkose.example</li>
+          <li>Yanıt süresi: 1-2 iş günü</li>
+          <li>Konum: Diyarbakır</li>
+        </ul>
+        <img src="images/saksi.svg" alt="Rafta duran saksı bitkileri çizimi" style="width:100%;border-radius:8px;">
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Yeşil Köşe Bitki Rehberi | Web Tasarımı Dersi Projesi</p>
+  </footer>
+</body>
+</html>

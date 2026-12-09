@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f3f8e8"/>
+  <path d="M120 210h160l-18 70H138z" fill="#a8541a"/>
+  <g fill="#2e7d32">
+    <path d="M200 210C150 170 120 110 160 60c40 30 50 90 40 150z"/>
+    <path d="M200 210C250 170 285 110 245 55c-40 30-55 95-45 155z"/>
+    <path d="M200 210C190 150 195 90 200 40c15 50 12 110 0 170z" fill="#43a047"/>
+  </g>
+</svg>
