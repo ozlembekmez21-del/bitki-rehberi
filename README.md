@@ -1,0 +1,2 @@
+# bitki-rehberi
+bitki-rehberi
